@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+    font-family: Arial, sans-serif;
+}
+header {
+    background: #FFC0CB;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+nav {
+  background: #FFB6C1;
+  padding: 10px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+nav a:hover {
+  color: yellow;
+}
+
+/* Hero Section */
+.hero {
+  height: 70vh;
+  background: url('SMAN9.jpeg') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 2px 2px 5px pink;
+  text-align: center;
+  margin:0;
+  padding:0;
+}
+.hero h1 {
+  font-size: 40px;
+  margin: 0;
+}
+.hero p {
+  font-size: 20px;
+}
+.hero button {
+  margin-top: 15px;
+  padding: 10px;
+  background: pink;
+  color: #white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.hero button:hover {
+  background: pink;
+  color: white;
+}
+/* Konten */
+main {
+  padding: 20px;
+  text-align: center;
+ }
+footer {
+  background: #FFC0CB;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+ }
